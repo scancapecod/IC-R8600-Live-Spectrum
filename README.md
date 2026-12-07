@@ -2,6 +2,8 @@
 
 **A Windows live spectrum and waterfall display for the Icom IC-R8600 receiver.**
 
+![IC-R8600 Live Spectrum Main Screen](IC-R8600-Live-Spectrum-Main-Screen.jpg)
+
 IC-R8600 Live Spectrum is a Windows application that provides a real-time spectrum and waterfall display using data received directly from an Icom IC-R8600 over a LAN connection.
 
 The application is designed to complement the receiver's built-in display, offering a flexible PC-based viewing experience with adjustable display proportions and a resizable interface.
